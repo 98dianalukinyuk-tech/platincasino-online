@@ -1,0 +1,9 @@
+{
+  "name": "Platincasino Hamburg — unabhängiger Guide",
+  "short_name": "Platin Guide",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef1f2",
+  "theme_color": "#1239a6",
+  "icons": []
+}
